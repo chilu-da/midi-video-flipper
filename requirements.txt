@@ -1,0 +1,6 @@
+pretty_midi
+mido
+python-rtmidi
+ffmpeg-python
+numpy
+tqdm
