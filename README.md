@@ -12,6 +12,4 @@ python -m venv .venv
 .venv/bin/python main.py
 ```
 
-Windowsでは `.venv/bin/python` の代わりに `.venv\Scripts\python.exe` を使います。
-
 同じタイミングから始まるMIDIと動画を選び、保存先を指定して書き出します。MIDIと動画のずれは事前に直してください。
