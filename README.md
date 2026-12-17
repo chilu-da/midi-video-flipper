@@ -1,18 +1,10 @@
 # 音MAD自動反転ツール
 
-選んだMIDIのタイミングに合わせて、入力動画を左右反転する区間を切り替えるツールです。
+MIDIのノートが鳴るたびに動画の左右を切り替えるツールです。手作業で反転点を打たずに、曲に合わせた映像を作れます。
 
-## 制作状況
+## 使い方
 
-開発版。ファイル選択、区間の計算、FFmpeg出力と進捗表示を実装しています。
-
-## 動作環境
-
-Python 3.11 と Tkinter。Linuxで必要な場合はディストリビューションの Tkinter パッケージも導入してください。 FFmpeg と FFprobe をPATHに追加します。
-
-## 実行方法
-
-リポジトリ直下で実行します。Windowsではコマンド内の `.venv/bin/python` を `.venv\Scripts\python.exe` に読み替えてください。
+Python 3.11とTkinterが必要です。先に `ffmpeg` と `ffprobe` にPATHを通します。
 
 ```sh
 python -m venv .venv
@@ -20,6 +12,6 @@ python -m venv .venv
 .venv/bin/python main.py
 ```
 
-## 制約と残作業
+Windowsでは `.venv/bin/python` の代わりに `.venv\Scripts\python.exe` を使います。
 
-使用するMIDIと動画のタイムラインは事前に揃えてください。FFmpegのコーデックを含む出力テストはこのMacで未実施です。
+同じタイミングから始まるMIDIと動画を選び、保存先を指定して書き出します。MIDIと動画のずれは事前に直してください。コーデックごとの書き出しは未検証です。
